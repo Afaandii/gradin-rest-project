@@ -33,8 +33,8 @@ Proyek ini adalah **RESTful API Master Data Kurir (Courier)** yang dibangun meng
 ### 1. Clone Repositori
 
 ```bash
-git clone https://github.com/USERNAME/gradin-courier-project.git
-cd gradin-courier-project
+git clone https://github.com/Afaandii/gradin-rest-project.git
+cd gradin-rest-project
 ```
 
 ### 2. Install Dependensi Composer
@@ -58,7 +58,7 @@ Sesuaikan konfigurasi database di file `.env`:
 DB_CONNECTION=pgsql
 DB_HOST=127.0.0.1
 DB_PORT=5432
-DB_DATABASE=gradin_courier
+DB_DATABASE=gradin_test
 DB_USERNAME=postgres
 DB_PASSWORD=your_password
 ```
